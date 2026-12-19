@@ -11,7 +11,7 @@
 # Package an existing modsecurity-proxy-wasm.wasm (no compile):
 #   podman build -f build/docker/Dockerfile.oci -t modsecurity-proxy-wasm:latest .
 
-FROM debian:trixie-slim@sha256:020c0d20b9880058cbe785a9db107156c3c75c2ac944a6aa7ab59f2add76a7bd AS builder
+FROM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS builder
 
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update && apt-get install -y --no-install-recommends \
